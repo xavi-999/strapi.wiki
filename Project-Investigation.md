@@ -1,6 +1,8 @@
 # Software Evolution - Strapi
 
-![](./resources//strapi-content-manager.png)
+
+<img width="858" alt="strapi" src="https://github.com/xavi-999/strapi/assets/128484119/a32cfacc-e7c4-4497-978f-12bc45bbabb5">
+
 
 ## What is Strapi?
 Strapi is an open-source headless Content Management System (CMS) built entirely in JavaScript and TypeScript. It enables users to manage content effectively across various platforms, offering flexibility and customization options. With its modern admin panel, users can create, edit, and publish content seamlessly, making it a popular choice for developers and content creators alike.
@@ -8,7 +10,8 @@ Strapi is an open-source headless Content Management System (CMS) built entirely
 ## How alive is the project?
 Founded in 2016, Strapi boasts a vibrant and active community on platforms like GitHub, where developers continuously contribute to its development and improvement. It currently boasts over 60k starts on Github with more than 300 releases and 900 contributors.
 
-![](./resources/strapi.png)
+![strapi-content-manager](https://github.com/xavi-999/strapi/assets/128484119/889746c3-7e9b-4434-83a5-69d4b57e402a)
+
 
 ## How important is it?
 Strapi plays a significant role in the realm of headless CMS solutions, offering users a powerful and customizable platform for managing any content within a reach of some clicks. Its importance lies in its ability to cater to diverse needs, from small-scale projects to enterprise-level applications. 
