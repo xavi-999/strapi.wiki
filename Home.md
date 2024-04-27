@@ -20,4 +20,16 @@ Strapi plays a significant role in the realm of headless CMS solutions, offering
 Strapi is particularly well-suited for projects that require flexible content management capabilities and seamless integration with different front-end frameworks and technologies. Its headless architecture allows for decoupling content from presentation, enabling developers to build dynamic and interactive websites, mobile apps, IoT applications, and more. Whether it's creating blogs, e-commerce platforms, or enterprise portals, Strapi provides the tools necessary to streamline content creation and delivery.
 
 ## What are the technologies involved?
-Strapi is built on top of Node.js and TypeScript, leveraging their performance and scalability benefits.
+Strapi is built on top of Node.js and TypeScript, leveraging their performance and scalability benefits. In addition to these basic technologies, are being used:
+
+1. Babel: For JavaScript transpilation;
+1. ESLint: For linting JavaScript and TypeScript code;
+1. Jest: For testing;
+1. Playwright: For browser automation testing;
+1. Prettier: For code formatting;
+1. Husky: For managing Git hooks;
+1. NX: A set of extensible dev tools for monorepos;
+1. TypeScript: A superset of JavaScript that adds static types;
+1. Swc: A JavaScript/TypeScript compiler;
+1. Lerna: A tool for managing JavaScript projects with multiple packages;
+1. Yarn: As the package manage.
