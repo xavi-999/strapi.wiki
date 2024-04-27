@@ -7,6 +7,8 @@
 
 ![image](https://github.com/xavi-999/strapi/assets/67168239/f406fdf6-086c-4cd6-bef8-06b6d9d28d38)
 
+This caused finding the class responsible for some of the issues to be solved very difficult. The structure is very branched and each of the branches has even more repetitive branched folders. For example, inside this core directory (**Figure 1**) there is a folder called email. What is this for? It is not clear enough for a developer which has never touched this code. As a matter of fact, if the email folder is opened there is a whole new ramification (maybe a new application) inside.
+
 
 **Improvement Suggestions**:
 
