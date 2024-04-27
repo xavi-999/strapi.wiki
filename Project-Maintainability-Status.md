@@ -35,7 +35,7 @@
 ![image](https://github.com/xavi-999/strapi/assets/67168239/cd671096-3555-41fc-ba62-fb24d751f714)
 
 
-Improvement Suggestions:
+# Improvement Suggestions:
 * Avoid the use of implicit variables, opting for explicit declarations that make the code clearer and more understandable.
 * Review and refactor excessive comments, ensuring they provide relevant and useful information without impairing code readability.
 * Establish clear coding style guidelines and conduct regular code reviews to ensure compliance and consistency throughout the project.
