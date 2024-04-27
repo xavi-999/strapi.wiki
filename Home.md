@@ -32,5 +32,5 @@ Strapi is built on top of Node.js and TypeScript, leveraging their performance a
 1. **TypeScript**: A superset of JavaScript that adds static types;
 1. **Swc**: A JavaScript/TypeScript compiler;
 1. **Lerna**: A tool for managing JavaScript projects with multiple packages;
-1. **Yarn**: As the package manage.
-1. **Docker**: For containerization of applications
+1. **Yarn**: As the package manage;
+1. **Docker**: For containerization of applications.
