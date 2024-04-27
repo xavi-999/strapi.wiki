@@ -6,7 +6,9 @@
 **Detailed Description**: The structure of the Strapi project has proven to be excessively complex and disorganized. The organization of folders and files does not follow a clear logic, making it difficult for contributors to locate and understand the different parts of the system. The presence of excessive branching and nested directories adds an additional layer of complexity, further complicating navigation and code maintenance. For example, the "core" folder contains ambiguous subfolders, such as "email," whose purpose is not immediately clear to those who are not familiar with the codebase. This lack of clarity and cohesion in the project structure may result in prolonged periods of investigation and frustration for the team.
 
 ![image](https://github.com/xavi-999/strapi/assets/67168239/f406fdf6-086c-4cd6-bef8-06b6d9d28d38)
-                                            Figure 1: Project Structure.
+
+                                                  Figure 1: Project Structure.
+
 
 This caused finding the class responsible for some of the issues to be solved very difficult. The structure is very branched and each of the branches has even more repetitive branched folders. For example, inside this core directory (**Figure 1**) there is a folder called email. What is this for? It is not clear enough for a developer which has never touched this code. As a matter of fact, if the email folder is opened there is a whole new ramification (maybe a new application) inside.
 
