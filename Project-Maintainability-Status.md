@@ -31,6 +31,10 @@
 
 **Detailed Description**: Although the source code of the Strapi project follows best practices overall, there is still room for improvement to increase its readability and maintainability. One area of concern is the presence of implicit variables and excessive comments in the code. Implicit variables can lead to ambiguities and make it difficult to understand the data flow. Excessive comments, on the other hand, can clutter the code and hinder its readability, especially if they are redundant or not up to date.
 
+
+![image](https://github.com/xavi-999/strapi/assets/67168239/cd671096-3555-41fc-ba62-fb24d751f714)
+
+
 Improvement Suggestions:
 * Avoid the use of implicit variables, opting for explicit declarations that make the code clearer and more understandable.
 * Review and refactor excessive comments, ensuring they provide relevant and useful information without impairing code readability.
