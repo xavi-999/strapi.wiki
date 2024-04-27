@@ -39,6 +39,13 @@ This caused finding the class responsible for some of the issues to be solved ve
 
 ![image](https://github.com/xavi-999/strapi/assets/67168239/cd671096-3555-41fc-ba62-fb24d751f714)
 
+This is definitely a messy *technical debt* stacked over time. This *bloats* classes indefinitely. Each of the classes the team was eager to explore had at least *2-3 big comments*, disrupting the flow of code readability. 
+
+As a matter of fact, most of these comments (**Figure 2**) were redundant, purely a *code smell*
+
+                                                  Figure 2: Code Structure.
+
+
 
 # Improvement Suggestions:
 * Avoid the use of implicit variables, opting for explicit declarations that make the code clearer and more understandable.
