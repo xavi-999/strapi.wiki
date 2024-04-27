@@ -23,3 +23,11 @@ Eager to explore and contribute, our team found themselves lost when figuring ou
 
 ## The variables used in the code were not explicit.
 
+## A lot of Comments present
+
+This is definitely a messy technical debt stacked over time. This bloats classes indefinitely. Each of the classes the team was eager to explore had at least 2-3 big comments, disrupting the flow of code readability. 
+
+<img width="795" alt="image" src="https://github.com/xavi-999/strapi/assets/128484119/9d40287c-cc46-4c96-960a-6ed877383fc3">
+
+As a matter of fact, most of these comments were redundant, purely a code smell.
+
