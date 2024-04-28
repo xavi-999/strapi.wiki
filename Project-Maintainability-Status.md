@@ -47,7 +47,7 @@ As a matter of fact, most of these comments (**Figure 2**) were redundant, purel
 
 
 
-# Improvement Suggestions:
+**Improvement Suggestions**:
 * Avoid the use of implicit variables, opting for explicit declarations that make the code clearer and more understandable.
 * Review and refactor excessive comments, ensuring they provide relevant and useful information without impairing code readability.
 * Establish clear coding style guidelines and conduct regular code reviews to ensure compliance and consistency throughout the project.
